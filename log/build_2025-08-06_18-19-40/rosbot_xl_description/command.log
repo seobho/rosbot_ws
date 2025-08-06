@@ -1,0 +1,6 @@
+Invoking command in '/home/seobho/rosbot_ws/build/rosbot_xl_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seobho/rosbot_ws/src/rosbot_xl_ros/rosbot_xl_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/rosbot_xl_description
+Invoked command in '/home/seobho/rosbot_ws/build/rosbot_xl_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seobho/rosbot_ws/src/rosbot_xl_ros/rosbot_xl_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/rosbot_xl_description
+Invoking command in '/home/seobho/rosbot_ws/build/rosbot_xl_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seobho/rosbot_ws/build/rosbot_xl_description -- -j8 -l8
+Invoked command in '/home/seobho/rosbot_ws/build/rosbot_xl_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seobho/rosbot_ws/build/rosbot_xl_description -- -j8 -l8
+Invoking command in '/home/seobho/rosbot_ws/build/rosbot_xl_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seobho/rosbot_ws/build/rosbot_xl_description
+Invoked command in '/home/seobho/rosbot_ws/build/rosbot_xl_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seobho/rosbot_ws/build/rosbot_xl_description

@@ -1,0 +1,1 @@
+/home/seobho/rosbot_ws/src/rosbot_xl_ros/rosbot_xl_gazebo/launch/spawn.launch.py

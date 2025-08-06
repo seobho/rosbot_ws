@@ -1,0 +1,6 @@
+Invoking command in '/home/seobho/rosbot_ws/build/explore_lite': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seobho/rosbot_ws/src/m-explore-ros2/explore -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/explore_lite
+Invoked command in '/home/seobho/rosbot_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seobho/rosbot_ws/src/m-explore-ros2/explore -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/explore_lite
+Invoking command in '/home/seobho/rosbot_ws/build/explore_lite': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seobho/rosbot_ws/build/explore_lite -- -j8 -l8
+Invoked command in '/home/seobho/rosbot_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seobho/rosbot_ws/build/explore_lite -- -j8 -l8
+Invoking command in '/home/seobho/rosbot_ws/build/explore_lite': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seobho/rosbot_ws/build/explore_lite
+Invoked command in '/home/seobho/rosbot_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seobho/rosbot_ws/build/explore_lite

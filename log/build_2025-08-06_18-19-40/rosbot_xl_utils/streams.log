@@ -1,0 +1,26 @@
+[1.541s] Invoking command in '/home/seobho/rosbot_ws/build/rosbot_xl_utils': PYTHONPATH=/home/seobho/rosbot_ws/build/rosbot_xl_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seobho/rosbot_ws/install/rosbot_xl_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seobho/rosbot_ws/build/rosbot_xl_utils/build --no-deps symlink_data
+[1.882s] running develop
+[2.126s] running egg_info
+[2.126s] creating rosbot_xl_utils.egg-info
+[2.127s] writing rosbot_xl_utils.egg-info/PKG-INFO
+[2.127s] writing dependency_links to rosbot_xl_utils.egg-info/dependency_links.txt
+[2.127s] writing entry points to rosbot_xl_utils.egg-info/entry_points.txt
+[2.127s] writing requirements to rosbot_xl_utils.egg-info/requires.txt
+[2.127s] writing top-level names to rosbot_xl_utils.egg-info/top_level.txt
+[2.127s] writing manifest file 'rosbot_xl_utils.egg-info/SOURCES.txt'
+[2.129s] reading manifest file 'rosbot_xl_utils.egg-info/SOURCES.txt'
+[2.129s] writing manifest file 'rosbot_xl_utils.egg-info/SOURCES.txt'
+[2.132s] running build_ext
+[2.132s] Creating /home/seobho/rosbot_ws/install/rosbot_xl_utils/lib/python3.10/site-packages/rosbot-xl-utils.egg-link (link to .)
+[2.134s] Installing flash_firmware script to /home/seobho/rosbot_ws/install/rosbot_xl_utils/lib/rosbot_xl_utils
+[2.134s] 
+[2.134s] Installed /home/seobho/rosbot_ws/build/rosbot_xl_utils
+[2.134s] running symlink_data
+[2.134s] creating /home/seobho/rosbot_ws/install/rosbot_xl_utils/share/ament_index
+[2.134s] creating /home/seobho/rosbot_ws/install/rosbot_xl_utils/share/ament_index/resource_index
+[2.134s] creating /home/seobho/rosbot_ws/install/rosbot_xl_utils/share/ament_index/resource_index/packages
+[2.135s] symbolically linking /home/seobho/rosbot_ws/build/rosbot_xl_utils/resource/rosbot_xl_utils -> /home/seobho/rosbot_ws/install/rosbot_xl_utils/share/ament_index/resource_index/packages
+[2.135s] symbolically linking /home/seobho/rosbot_ws/build/rosbot_xl_utils/package.xml -> /home/seobho/rosbot_ws/install/rosbot_xl_utils/share/rosbot_xl_utils
+[2.135s] creating /home/seobho/rosbot_ws/install/rosbot_xl_utils/share/rosbot_xl_utils/firmware
+[2.135s] symbolically linking /home/seobho/rosbot_ws/build/rosbot_xl_utils/firmware/firmware-v1.4.0.bin -> /home/seobho/rosbot_ws/install/rosbot_xl_utils/share/rosbot_xl_utils/firmware
+[2.179s] Invoked command in '/home/seobho/rosbot_ws/build/rosbot_xl_utils' returned '0': PYTHONPATH=/home/seobho/rosbot_ws/build/rosbot_xl_utils/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seobho/rosbot_ws/install/rosbot_xl_utils/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seobho/rosbot_ws/build/rosbot_xl_utils/build --no-deps symlink_data

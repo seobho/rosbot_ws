@@ -1,0 +1,105 @@
+[0.022s] Invoking command in '/home/seobho/rosbot_ws/build/husarion_gz_worlds': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seobho/rosbot_ws/src/husarion_gz_worlds -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/husarion_gz_worlds
+[0.043s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.308s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.454s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.585s] -- Configuring done
+[0.588s] -- Generating done
+[0.590s] -- Build files have been written to: /home/seobho/rosbot_ws/build/husarion_gz_worlds
+[0.596s] Invoked command in '/home/seobho/rosbot_ws/build/husarion_gz_worlds' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seobho/rosbot_ws/src/husarion_gz_worlds -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/husarion_gz_worlds
+[0.598s] Invoking command in '/home/seobho/rosbot_ws/build/husarion_gz_worlds': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seobho/rosbot_ws/build/husarion_gz_worlds -- -j8 -l8
+[0.637s] Invoked command in '/home/seobho/rosbot_ws/build/husarion_gz_worlds' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seobho/rosbot_ws/build/husarion_gz_worlds -- -j8 -l8
+[0.648s] Invoking command in '/home/seobho/rosbot_ws/build/husarion_gz_worlds': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seobho/rosbot_ws/build/husarion_gz_worlds
+[0.657s] -- Install configuration: ""
+[0.658s] -- Execute custom install script
+[0.660s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/config/teleop.config
+[0.673s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/launch/gz_sim.launch.py
+[0.685s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/ConferenceTable/meshes/conference_table.stl
+[0.694s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/ConferenceTable/model.config
+[0.703s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/ConferenceTable/model.sdf
+[0.714s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Door/meshes/door.stl
+[0.724s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Door/model.config
+[0.736s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Door/model.sdf
+[0.747s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/HusarionLogo/meshes/husarion_logo.dae
+[0.754s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Kitchen/meshes/kitchen.stl
+[0.764s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Kitchen/model.config
+[0.777s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Kitchen/model.sdf
+[0.785s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Laptop/meshes/laptop.stl
+[0.796s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Laptop/model.config
+[0.808s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Laptop/model.sdf
+[0.818s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Rosbot/meshes/astra.dae
+[0.830s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Rosbot/meshes/box.dae
+[0.844s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Rosbot/meshes/rplidar.dae
+[0.856s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Rosbot/meshes/upper.dae
+[0.867s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Rosbot/meshes/wheel.dae
+[0.876s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Rosbot/model.config
+[0.887s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Rosbot/model.sdf
+[0.901s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/black_concrete.png
+[0.914s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_1.mtl
+[0.926s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_1.obj
+[0.938s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_10.mtl
+[0.952s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_10.obj
+[0.966s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_11.mtl
+[0.977s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_11.obj
+[0.989s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_12.mtl
+[1.000s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_12.obj
+[1.014s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_13.mtl
+[1.028s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_13.obj
+[1.047s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_14.mtl
+[1.066s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_14.obj
+[1.085s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_2.mtl
+[1.105s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_2.obj
+[1.125s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_3.mtl
+[1.146s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_3.obj
+[1.164s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_4.mtl
+[1.181s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_4.obj
+[1.192s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_5.mtl
+[1.204s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_5.obj
+[1.216s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_6.mtl
+[1.228s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_6.obj
+[1.236s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_7.mtl
+[1.248s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_7.obj
+[1.257s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_8.mtl
+[1.267s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_8.obj
+[1.275s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_9.mtl
+[1.284s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/floor_9.obj
+[1.292s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/model.material
+[1.300s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/wall_1.mtl
+[1.310s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/wall_1.obj
+[1.318s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/wall_2.mtl
+[1.328s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/wall_2.obj
+[1.336s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/white_carpet.png
+[1.345s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/white_tiles.png
+[1.353s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/white_wall.png
+[1.361s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/wood1.png
+[1.369s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/meshes/wood2.png
+[1.378s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/model.config
+[1.386s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Surfaces/model.sdf
+[1.394s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Tv/meshes/tv.stl
+[1.403s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Tv/model.config
+[1.413s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/Tv/model.sdf
+[1.421s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/WaterDispenser/meshes/water_dispenser.dae
+[1.430s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/WaterDispenser/model.config
+[1.437s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/models/WaterDispenser/model.sdf
+[1.448s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/worlds/empty_with_plugins.sdf
+[1.456s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/worlds/husarion_office.sdf
+[1.465s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/worlds/husarion_world.sdf
+[1.473s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/worlds/sonoma_raceway.sdf
+[1.481s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/maps/husarion_world.pgm
+[1.489s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/maps/husarion_world.yaml
+[1.499s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/environment/husarion_gz_worlds.sh
+[1.507s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/ament_index/resource_index/package_run_dependencies/husarion_gz_worlds
+[1.515s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/ament_index/resource_index/parent_prefix_path/husarion_gz_worlds
+[1.524s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/environment/ament_prefix_path.sh
+[1.533s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/environment/ament_prefix_path.dsv
+[1.546s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/environment/path.sh
+[1.555s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/environment/path.dsv
+[1.569s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/local_setup.bash
+[1.582s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/local_setup.sh
+[1.595s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/local_setup.zsh
+[1.608s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/local_setup.dsv
+[1.622s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.dsv
+[1.636s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/ament_index/resource_index/packages/husarion_gz_worlds
+[1.650s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/cmake/husarion_gz_worldsConfig.cmake
+[1.663s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/cmake/husarion_gz_worldsConfig-version.cmake
+[1.677s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_gz_worlds/share/husarion_gz_worlds/package.xml
+[1.696s] Invoked command in '/home/seobho/rosbot_ws/build/husarion_gz_worlds' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seobho/rosbot_ws/build/husarion_gz_worlds

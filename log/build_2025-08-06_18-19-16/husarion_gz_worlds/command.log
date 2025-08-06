@@ -1,0 +1,2 @@
+Invoking command in '/home/seobho/rosbot_ws/build/husarion_gz_worlds': /usr/bin/cmake /home/seobho/rosbot_ws/src/husarion_gz_worlds -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/husarion_gz_worlds
+Invoked command in '/home/seobho/rosbot_ws/build/husarion_gz_worlds' returned '1': /usr/bin/cmake /home/seobho/rosbot_ws/src/husarion_gz_worlds -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/husarion_gz_worlds

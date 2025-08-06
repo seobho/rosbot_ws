@@ -1,0 +1,1 @@
+Invoking command in '/home/seobho/rosbot_ws/build/multirobot_map_merge': /usr/bin/cmake /home/seobho/rosbot_ws/src/m-explore-ros2/map_merge -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/multirobot_map_merge

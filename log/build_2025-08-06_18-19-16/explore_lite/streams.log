@@ -1,0 +1,20 @@
+[0.014s] Invoking command in '/home/seobho/rosbot_ws/build/explore_lite': /usr/bin/cmake /home/seobho/rosbot_ws/src/m-explore-ros2/explore -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/explore_lite
+[0.439s] -- The C compiler identification is GNU 11.4.0
+[0.439s] -- The CXX compiler identification is GNU 11.4.0
+[0.440s] -- Detecting C compiler ABI info
+[0.440s] -- Detecting C compiler ABI info - done
+[0.440s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.440s] -- Detecting C compile features
+[0.440s] -- Detecting C compile features - done
+[0.442s] -- Detecting CXX compiler ABI info
+[0.520s] -- Detecting CXX compiler ABI info - done
+[0.536s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.538s] -- Detecting CXX compile features
+[0.538s] -- Detecting CXX compile features - done
+[0.539s] [31mCMake Error at CMakeLists.txt:20 (message):
+[0.539s]   ROS_DISTRO is not defined.
+[0.539s] 
+[0.539s] [0m
+[0.539s] -- Configuring incomplete, errors occurred!
+[0.539s] See also "/home/seobho/rosbot_ws/build/explore_lite/CMakeFiles/CMakeOutput.log".
+[0.545s] Invoked command in '/home/seobho/rosbot_ws/build/explore_lite' returned '1': /usr/bin/cmake /home/seobho/rosbot_ws/src/m-explore-ros2/explore -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/explore_lite

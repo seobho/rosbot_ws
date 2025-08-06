@@ -1,0 +1,1 @@
+Invoking command in '/home/seobho/rosbot_ws/build/husarion_components_description': /usr/bin/cmake /home/seobho/rosbot_ws/src/husarion_components_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/husarion_components_description

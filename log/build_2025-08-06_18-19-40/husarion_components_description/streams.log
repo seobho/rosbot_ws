@@ -1,0 +1,88 @@
+[0.023s] Invoking command in '/home/seobho/rosbot_ws/build/husarion_components_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seobho/rosbot_ws/src/husarion_components_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/husarion_components_description
+[0.041s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.279s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.434s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.475s] -- Found ament_cmake_pytest: 1.3.12 (/opt/ros/humble/share/ament_cmake_pytest/cmake)
+[1.314s] -- Configuring done
+[1.317s] -- Generating done
+[1.320s] -- Build files have been written to: /home/seobho/rosbot_ws/build/husarion_components_description
+[1.542s] Invoked command in '/home/seobho/rosbot_ws/build/husarion_components_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seobho/rosbot_ws/src/husarion_components_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seobho/rosbot_ws/install/husarion_components_description
+[1.544s] Invoking command in '/home/seobho/rosbot_ws/build/husarion_components_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seobho/rosbot_ws/build/husarion_components_description -- -j8 -l8
+[1.583s] Invoked command in '/home/seobho/rosbot_ws/build/husarion_components_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seobho/rosbot_ws/build/husarion_components_description -- -j8 -l8
+[1.585s] Invoking command in '/home/seobho/rosbot_ws/build/husarion_components_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seobho/rosbot_ws/build/husarion_components_description
+[1.594s] -- Install configuration: ""
+[1.595s] -- Execute custom install script
+[1.596s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/devs/dev01.dae
+[1.611s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/devs/dev02.dae
+[1.626s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/devs/dev03.dae
+[1.641s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/devs/dev04h.dae
+[1.654s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/devs/dev04l.dae
+[1.666s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/devs/dev05.dae
+[1.680s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/devs/dev06.dae
+[1.692s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/devs/dev07.dae
+[1.703s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/devs/dev07t.dae
+[1.713s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/devs/dev09.dae
+[1.721s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/teltonika_003R-00253.dae
+[1.731s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/meshes/teltonika_003R-00253_collision.stl
+[1.739s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/components.urdf.xacro
+[1.747s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/dev.urdf.xacro
+[1.755s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/gz_sensor.urdf.xacro
+[1.762s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/intel_realsense_d435.urdf.xacro
+[1.770s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/kinova.urdf.xacro
+[1.777s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/luxonis_depthai.urdf.xacro
+[1.785s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/orbbec_astra.urdf.xacro
+[1.793s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/ouster.urdf.xacro
+[1.800s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/robotiq.urdf.xacro
+[1.810s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/slamtec_rplidar.urdf.xacro
+[1.817s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/stereolabs_zed.urdf.xacro
+[1.827s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/teltonika_003R-00253.urdf.xacro
+[1.835s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/ur.urdf.xacro
+[1.846s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/velodyne_puck.urdf.xacro
+[1.854s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/wibotic_receiver.urdf.xacro
+[1.863s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/urdf/wibotic_station.urdf.xacro
+[1.872s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_components.launch.py
+[1.880s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_intel_realsense_d435.launch.py
+[1.888s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_kinova_6dof.launch.py
+[1.897s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_kinova_7dof.launch.py
+[1.905s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_luxonis_depthai.launch.py
+[1.914s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_orbbec_astra.launch.py
+[1.925s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_ouster_os.launch.py
+[1.933s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_robotiq.launch.py
+[1.943s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_slamtec_rplidar.launch.py
+[1.951s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_stereolabs_zed.launch.py
+[1.960s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_teltonika.launch.py
+[1.969s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_ur.launch.py
+[1.979s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_velodyne.launch.py
+[1.987s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/launch/gz_wibotic_station.launch.py
+[1.995s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/gz_intel_realsense_d435_remappings.yaml
+[2.003s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/gz_kinova_remappings.yaml
+[2.013s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/gz_luxonis_depthai_remappings.yaml
+[2.022s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/gz_orbbec_astra_remappings.yaml
+[2.032s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/gz_ouster_os_remappings.yaml
+[2.044s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/gz_slamtec_rplidar_remappings.yaml
+[2.051s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/gz_stereolabs_zed_remappings.yaml
+[2.059s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/gz_teltonika_remappings.yaml
+[2.067s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/gz_velodyne_remappings.yaml
+[2.075s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/kinova_6dof_controllers.yaml
+[2.082s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/kinova_7dof_controllers.yaml
+[2.091s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/robotiq_controllers.yaml
+[2.099s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/config/ur_controllers.yaml
+[2.109s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/test/component.urdf.xacro
+[2.116s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/test/test_components_xacro.py
+[2.125s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/environment/husarion_components_description.sh
+[2.133s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/ament_index/resource_index/package_run_dependencies/husarion_components_description
+[2.143s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/ament_index/resource_index/parent_prefix_path/husarion_components_description
+[2.152s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/environment/ament_prefix_path.sh
+[2.162s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/environment/ament_prefix_path.dsv
+[2.173s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/environment/path.sh
+[2.182s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/environment/path.dsv
+[2.192s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/local_setup.bash
+[2.200s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/local_setup.sh
+[2.210s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/local_setup.zsh
+[2.218s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/local_setup.dsv
+[2.229s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.dsv
+[2.237s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/ament_index/resource_index/packages/husarion_components_description
+[2.247s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/cmake/husarion_components_descriptionConfig.cmake
+[2.255s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/cmake/husarion_components_descriptionConfig-version.cmake
+[2.264s] -- Symlinking: /home/seobho/rosbot_ws/install/husarion_components_description/share/husarion_components_description/package.xml
+[2.276s] Invoked command in '/home/seobho/rosbot_ws/build/husarion_components_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seobho/rosbot_ws/build/husarion_components_description
